@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.venv/
+.DS_Store
+*-report/
+report*/
+*.xlsx
+*.csv
+!example-old.csv
+!example-new.csv
+.env
+.env.*
